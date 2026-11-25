@@ -1,2 +1,19 @@
 # RememberToForget
-Repository for code utilized in the paper Remember To Forget: Balancing retention and clearance in working memory
+Repository for code utilized in the paper ''Remember To Forget: Balancing retention and clearance in working memory'' by Heather L Cihak and Zachary P Kilpatrick. These sample scripts/notebooks describe how the simulations were run, theory was calculated, and figure panels generated. 
+
+# System and files
+The code was run on MacOS 26 on computers with Apple M1 and M4 chips. Python3 was utilized for all code which is presented in Jupyter Notebook files. 
+The model code and functions are located in the file ''remember_to_forget_model_functions''. Sample Figure 1-5 panels can be found in the notebook ''StationaryProfilesAndOptimalForgetting''. Sample Figure 6-10 panels are found in the ''SerialDependence'' notebook. Folders contain txt files of stored simulation results and vectors. 
+
+# Where did this Data Come from?
+No new empirical data were generated for this study. The behavioral data of Pascucci et al. (2019)
+635
+used for comparison are publicly available at https://doi.org/10.5281/zenodo.2544946.
+Raw experimental data from ''Pascucci D, Mancuso G, Santandrea E, Della Libera C, Plomp G, Chelazzi L. Laws of concatenated perception:
+Vision goes for novelty, decisions for perseverance. PLoS biology. 2019; 17(3):e3000144.'' experiments 1 and 3 are copied here. The processed data is also in the main branch.
+
+Packages utilized are listed in the preambles of the files. 
+
+# Acknowledgements/Notes
+Thank you to all who have created python packages, examples, and open source code utilized in this work. I am most definitely not a software engineer, but with every project and search I am ever grateful for the work others have shared that has helped me improve over the years. Here's to many more years of continued improvement.
+

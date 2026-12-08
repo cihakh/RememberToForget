@@ -1,5 +1,5 @@
 # RememberToForget
-Repository for code utilized in the paper ''Remember To Forget: Balancing retention and clearance in working memory'' by Heather L Cihak and Zachary P Kilpatrick [to be submitted to arxiv]. These sample scripts/notebooks describe how the simulations were run, theory was calculated, and figure panels generated. 
+Repository for code utilized in the paper ''Remember To Forget: Balancing retention and clearance in working memory'' by Heather L Cihak and Zachary P Kilpatrick [on bioarxiv: https://doi.org/10.64898/2026.11.28.769887]. These sample scripts/notebooks describe how the simulations were run, theory was calculated, and figure panels generated. 
 
 # System and files
 The code was run on MacOS 26 on computers with Apple M1 and M4 chips. Python3 was utilized for all code which is presented in Jupyter Notebook files. 
